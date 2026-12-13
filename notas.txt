@@ -1,0 +1,3 @@
+Este archivo servirá para probar cambios en Git.
+Primera nota: Git guarda instantáneas del proyecto.
+Segunda nota: el área de preparación permite elegir qué cambios confirmar.
